@@ -1,0 +1,7 @@
+brain,scenario,guard_samples,alert_rate,mean_time_to_alert_s,mean_alert_seconds,alerted_before_first_fire_rate,mean_warning_time_s
+DistanceOnly,HighFlyover,44,1,14.902,7.965,,
+DistanceOnly,GroundIdle,36,1,5.681,21.76,,
+DistanceOnly,AttackRun,40,1,5.507,10.981,1,4.284
+Bayesian,HighFlyover,44,0,,0,,
+Bayesian,GroundIdle,36,0.889,7.549,20.199,,
+Bayesian,AttackRun,40,0.8,7.859,9.143,0.8,1.931

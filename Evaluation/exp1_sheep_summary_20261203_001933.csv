@@ -1,0 +1,5 @@
+brain,trials,mean_survival_rate,sd_survival_rate,mean_burned,mean_time_to_first_kill_s,mean_kills_per_breath,mean_dodges
+NoAI,10,0,0,25,3.54,3.006,0
+FleeOnly,10,0,0,25,3.555,2.897,0
+FleeAndFlock,10,0,0,25,3.818,2.848,0
+FullAI,10,0,0,25,5.694,2.607,112.5

@@ -1,0 +1,2 @@
+brain,scenario,guard_samples,alert_rate,mean_time_to_alert_s,mean_alert_seconds,alerted_before_first_fire_rate,mean_warning_time_s
+DistanceOnly,HighFlyover,8,1,9.648,8.01,,

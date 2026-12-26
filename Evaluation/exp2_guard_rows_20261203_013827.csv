@@ -1,0 +1,9 @@
+brain,scenario,trial,guard,role,is_target,min_dist_to_post,post_radius,alerted,time_to_alert_s,alert_seconds,suspicious_seconds,max_belief,first_fire_s,warning_time_s
+DistanceOnly,HighFlyover,1,Guard_1,Spearman,1,0.02,45,1,14.972,6.561,0,1,,
+DistanceOnly,HighFlyover,1,Guard_3,Spearman,0,0.02,45,1,15.13,6.049,0,1,,
+DistanceOnly,HighFlyover,1,Crossbowman_3,Crossbowman,0,19.791,70,1,4.43,9.585,0,1,,
+DistanceOnly,HighFlyover,1,Crossbowman_2,Crossbowman,0,19.791,70,1,4.249,9.592,0,1,,
+DistanceOnly,HighFlyover,1,Crossbowman_1,Crossbowman,0,19.791,70,1,4.031,9.579,0,1,,
+DistanceOnly,HighFlyover,1,Guard_2,Spearman,0,0.02,45,1,14.996,6.582,0,1,,
+DistanceOnly,HighFlyover,1,Crossbowman_4q,Crossbowman,0,19.791,70,1,4.407,9.572,0,1,,
+DistanceOnly,HighFlyover,1,Guard_4,Spearman,0,0.02,45,1,14.972,6.561,0,1,,

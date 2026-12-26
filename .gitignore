@@ -1,0 +1,102 @@
+# ---------- Unity generated folders (rebuilt automatically) ----------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ---------- Third-party asset packs (licences don't allow public redistribution) ----------
+# Credited with download links in README.md. Remove a line to include that pack (private repo only).
+/[Aa]ssets/FantasyEnvironments/
+/[Aa]ssets/FantasyEnvironments.meta
+/[Aa]ssets/Blink/
+/[Aa]ssets/Blink.meta
+/[Aa]ssets/EmaceArt/
+/[Aa]ssets/EmaceArt.meta
+/[Aa]ssets/Advance Studios/
+/[Aa]ssets/Advance Studios.meta
+/[Aa]ssets/AdobeMano/
+/[Aa]ssets/AdobeMano.meta
+/[Aa]ssets/UrsaAnimation/
+/[Aa]ssets/UrsaAnimation.meta
+/[Aa]ssets/miaumori/
+/[Aa]ssets/miaumori.meta
+/[Aa]ssets/Fantasy knight/
+/[Aa]ssets/Fantasy knight.meta
+/[Aa]ssets/OccaSoftware/
+/[Aa]ssets/OccaSoftware.meta
+/[Aa]ssets/RedDragon 1.2/
+/[Aa]ssets/RedDragon 1.2.meta
+/[Aa]ssets/Pure Poly/
+/[Aa]ssets/Pure Poly.meta
+/[Aa]ssets/TerrainSampleAssets/
+/[Aa]ssets/TerrainSampleAssets.meta
+/[Aa]ssets/10 Fantasy Medieval Ambient Tracks/
+/[Aa]ssets/10 Fantasy Medieval Ambient Tracks.meta
+/[Aa]ssets/Nature - Essentials/
+/[Aa]ssets/Nature - Essentials.meta
+/[Aa]ssets/shashirajproductions/
+/[Aa]ssets/shashirajproductions.meta
+
+# ---------- All audio (not included in the public repo) ----------
+/[Aa]ssets/[Aa]udio/
+/[Aa]ssets/[Aa]udio.meta
+*.wav
+*.wav.meta
+*.mp3
+*.mp3.meta
+*.ogg
+*.ogg.meta
+*.flac
+*.flac.meta
+
+# Unused packs (delete these from the project instead, if you haven't yet)
+/[Aa]ssets/AllSkyFree/
+/[Aa]ssets/AllSkyFree.meta
+/[Aa]ssets/Fantasy Skybox FREE/
+/[Aa]ssets/Fantasy Skybox FREE.meta
+/[Aa]ssets/WoodlandVillageFree/
+/[Aa]ssets/WoodlandVillageFree.meta
+/[Aa]ssets/Solodream/
+/[Aa]ssets/Solodream.meta
+/[Aa]ssets/Standard Assets/
+/[Aa]ssets/Standard Assets.meta
+/[Aa]ssets/TutorialInfo/
+/[Aa]ssets/TutorialInfo.meta
+
+# ---------- IDE / project files ----------
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pdb.meta
+*.mdb.meta
+
+# ---------- Builds, crash reports, packages ----------
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.zip
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+AssetUsageReport.txt
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+Desktop.ini

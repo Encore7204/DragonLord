@@ -1,0 +1,5 @@
+condition,command,attempts,accuracy,missed,wrong_command,mean_latency_s
+"quiet room",Dohaeris,10,0.9,1,0,1.974
+"quiet room",Soves,10,1,0,0,1.765
+"quiet room",Lykiri,10,0.9,1,0,1.75
+"quiet room",Dracarys,10,1,0,0,1.979
